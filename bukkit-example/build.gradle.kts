@@ -14,7 +14,7 @@ dependencies {
     implementation(project(":persistence"))
 
     // -- dream-utilties --
-    implementation("cc.dreamcode:utilities-adventure:2.0.2")
+    implementation("cc.dreamcode:utilities-adventure:2.0.3")
 
     // -- dream-notice --
     implementation("cc.dreamcode.notice:bukkit:2.0.8")
@@ -24,6 +24,6 @@ dependencies {
     implementation("cc.dreamcode.command:bukkit:2.4.1")
 
     // -- dream-menu --
-    implementation("cc.dreamcode.menu:bukkit:2.0.2")
-    implementation("cc.dreamcode.menu:bukkit-serializer:2.0.2")
+    implementation("cc.dreamcode.menu:bukkit:2.0.3")
+    implementation("cc.dreamcode.menu:bukkit-serializer:2.0.3")
 }
